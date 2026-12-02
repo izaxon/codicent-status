@@ -1,7 +1,12 @@
 {
-  "status": "Degraded Performance",
-  "last_checked": "2026-12-02T10:35:18Z",
+  "status": "Operational",
+  "last_checked": "2026-12-02T10:45:49Z",
   "history": [
+    {
+      "status": "Operational",
+      "timestamp": "2026-12-02T10:45:49Z",
+      "message": "All systems operational"
+    },
     {
       "status": "Degraded Performance",
       "timestamp": "2026-12-02T10:35:18Z",
@@ -246,11 +251,6 @@
       "status": "Partial Outage",
       "timestamp": "2026-04-30T04:36:06Z",
       "message": "Service returned an error (HTTP 523)"
-    },
-    {
-      "status": "Operational",
-      "timestamp": "2026-04-26T00:02:30Z",
-      "message": "All systems operational"
     }
   ]
 }
