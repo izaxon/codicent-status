@@ -1,7 +1,12 @@
 {
-  "status": "Partial Outage",
-  "last_checked": "2026-12-05T22:30:45Z",
+  "status": "Operational",
+  "last_checked": "2026-12-05T22:38:13Z",
   "history": [
+    {
+      "status": "Operational",
+      "timestamp": "2026-12-05T22:38:13Z",
+      "message": "All systems operational"
+    },
     {
       "status": "Partial Outage",
       "timestamp": "2026-12-05T22:30:45Z",
@@ -246,11 +251,6 @@
       "status": "Degraded Performance",
       "timestamp": "2026-04-30T15:45:06Z",
       "message": "Unexpected response from service (HTTP 000000)"
-    },
-    {
-      "status": "Operational",
-      "timestamp": "2026-04-30T05:44:45Z",
-      "message": "All systems operational"
     }
   ]
 }
