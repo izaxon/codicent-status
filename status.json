@@ -1,7 +1,12 @@
 {
-  "status": "Partial Outage",
-  "last_checked": "2026-12-18T22:32:48Z",
+  "status": "Operational",
+  "last_checked": "2026-12-18T22:40:11Z",
   "history": [
+    {
+      "status": "Operational",
+      "timestamp": "2026-12-18T22:40:11Z",
+      "message": "All systems operational"
+    },
     {
       "status": "Partial Outage",
       "timestamp": "2026-12-18T22:32:48Z",
@@ -246,11 +251,6 @@
       "status": "Partial Outage",
       "timestamp": "2026-05-31T21:33:58Z",
       "message": "Service returned an error (HTTP 523)"
-    },
-    {
-      "status": "Operational",
-      "timestamp": "2026-05-10T21:54:32Z",
-      "message": "All systems operational"
     }
   ]
 }
